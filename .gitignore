@@ -1,0 +1,15 @@
+# 金鑰：絕對不要提交
+.env
+.streamlit/secrets.toml
+
+# 本機資料庫：可能含有真實發票
+ledger.db
+ledger.db-*
+
+# Python 環境與快取
+.venv/
+__pycache__/
+*.pyc
+
+# Office 暫存檔
+~$*

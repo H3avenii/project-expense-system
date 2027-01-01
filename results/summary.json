@@ -1,0 +1,402 @@
+{
+ "model": "gpt-5.6-luna",
+ "time": "2026-12-14T11:42:32",
+ "samples": 20,
+ "runs": 3,
+ "ai_calls_ok": 60,
+ "avg_seconds": 3.32,
+ "input_tokens": 94914,
+ "output_tokens": 10501,
+ "accuracy": {
+  "只用 QR Code": {
+   "invoice_no": [
+    30,
+    42
+   ],
+   "date": [
+    30,
+    60
+   ],
+   "total": [
+    30,
+    60
+   ],
+   "category": [
+    0,
+    60
+   ]
+  },
+  "只用 AI": {
+   "invoice_no": [
+    42,
+    42
+   ],
+   "date": [
+    50,
+    60
+   ],
+   "total": [
+    57,
+    60
+   ],
+   "category": [
+    55,
+    60
+   ]
+  },
+  "QR Code＋AI": {
+   "invoice_no": [
+    42,
+    42
+   ],
+   "date": [
+    50,
+    60
+   ],
+   "total": [
+    57,
+    60
+   ],
+   "category": [
+    55,
+    60
+   ]
+  }
+ },
+ "review": {
+  "已核對": [
+   30,
+   30
+  ],
+  "待確認": [
+   20,
+   30
+  ]
+ },
+ "errors": [
+  [
+   1,
+   "sample_12.jpg",
+   "污損",
+   "只用 AI",
+   "date",
+   "2026-11-29",
+   null
+  ],
+  [
+   1,
+   "sample_12.jpg",
+   "污損",
+   "只用 AI",
+   "category",
+   "餐飲",
+   "其他"
+  ],
+  [
+   1,
+   "sample_12.jpg",
+   "污損",
+   "QR Code＋AI",
+   "date",
+   "2026-11-29",
+   null
+  ],
+  [
+   1,
+   "sample_12.jpg",
+   "污損",
+   "QR Code＋AI",
+   "category",
+   "餐飲",
+   "其他"
+  ],
+  [
+   1,
+   "sample_19.jpg",
+   "污損",
+   "只用 AI",
+   "date",
+   "2026-12-01",
+   "2025-12-01"
+  ],
+  [
+   1,
+   "sample_19.jpg",
+   "污損",
+   "QR Code＋AI",
+   "date",
+   "2026-12-01",
+   "2025-12-01"
+  ],
+  [
+   1,
+   "sample_20.jpg",
+   "污損",
+   "只用 AI",
+   "date",
+   "2026-12-05",
+   null
+  ],
+  [
+   1,
+   "sample_20.jpg",
+   "污損",
+   "只用 AI",
+   "category",
+   "交通",
+   "餐飲"
+  ],
+  [
+   1,
+   "sample_20.jpg",
+   "污損",
+   "QR Code＋AI",
+   "date",
+   "2026-12-05",
+   null
+  ],
+  [
+   1,
+   "sample_20.jpg",
+   "污損",
+   "QR Code＋AI",
+   "category",
+   "交通",
+   "餐飲"
+  ],
+  [
+   2,
+   "sample_11.jpg",
+   "污損",
+   "只用 AI",
+   "date",
+   "2026-11-26",
+   "2026-11-20"
+  ],
+  [
+   2,
+   "sample_11.jpg",
+   "污損",
+   "只用 AI",
+   "total",
+   225,
+   525
+  ],
+  [
+   2,
+   "sample_11.jpg",
+   "污損",
+   "QR Code＋AI",
+   "date",
+   "2026-11-26",
+   "2026-11-20"
+  ],
+  [
+   2,
+   "sample_11.jpg",
+   "污損",
+   "QR Code＋AI",
+   "total",
+   225,
+   525
+  ],
+  [
+   2,
+   "sample_12.jpg",
+   "污損",
+   "只用 AI",
+   "date",
+   "2026-11-29",
+   null
+  ],
+  [
+   2,
+   "sample_12.jpg",
+   "污損",
+   "只用 AI",
+   "total",
+   236,
+   536
+  ],
+  [
+   2,
+   "sample_12.jpg",
+   "污損",
+   "QR Code＋AI",
+   "date",
+   "2026-11-29",
+   null
+  ],
+  [
+   2,
+   "sample_12.jpg",
+   "污損",
+   "QR Code＋AI",
+   "total",
+   236,
+   536
+  ],
+  [
+   2,
+   "sample_19.jpg",
+   "污損",
+   "只用 AI",
+   "date",
+   "2026-12-01",
+   null
+  ],
+  [
+   2,
+   "sample_19.jpg",
+   "污損",
+   "QR Code＋AI",
+   "date",
+   "2026-12-01",
+   null
+  ],
+  [
+   2,
+   "sample_20.jpg",
+   "污損",
+   "只用 AI",
+   "date",
+   "2026-12-05",
+   "2025-12-05"
+  ],
+  [
+   2,
+   "sample_20.jpg",
+   "污損",
+   "只用 AI",
+   "category",
+   "交通",
+   "餐飲"
+  ],
+  [
+   2,
+   "sample_20.jpg",
+   "污損",
+   "QR Code＋AI",
+   "date",
+   "2026-12-05",
+   "2025-12-05"
+  ],
+  [
+   2,
+   "sample_20.jpg",
+   "污損",
+   "QR Code＋AI",
+   "category",
+   "交通",
+   "餐飲"
+  ],
+  [
+   3,
+   "sample_12.jpg",
+   "污損",
+   "只用 AI",
+   "date",
+   "2026-11-29",
+   null
+  ],
+  [
+   3,
+   "sample_12.jpg",
+   "污損",
+   "只用 AI",
+   "total",
+   236,
+   234
+  ],
+  [
+   3,
+   "sample_12.jpg",
+   "污損",
+   "只用 AI",
+   "category",
+   "餐飲",
+   "其他"
+  ],
+  [
+   3,
+   "sample_12.jpg",
+   "污損",
+   "QR Code＋AI",
+   "date",
+   "2026-11-29",
+   null
+  ],
+  [
+   3,
+   "sample_12.jpg",
+   "污損",
+   "QR Code＋AI",
+   "total",
+   236,
+   234
+  ],
+  [
+   3,
+   "sample_12.jpg",
+   "污損",
+   "QR Code＋AI",
+   "category",
+   "餐飲",
+   "其他"
+  ],
+  [
+   3,
+   "sample_19.jpg",
+   "污損",
+   "只用 AI",
+   "date",
+   "2026-12-01",
+   "2023-12-01"
+  ],
+  [
+   3,
+   "sample_19.jpg",
+   "污損",
+   "QR Code＋AI",
+   "date",
+   "2026-12-01",
+   "2023-12-01"
+  ],
+  [
+   3,
+   "sample_20.jpg",
+   "污損",
+   "只用 AI",
+   "date",
+   "2026-12-05",
+   null
+  ],
+  [
+   3,
+   "sample_20.jpg",
+   "污損",
+   "只用 AI",
+   "category",
+   "交通",
+   "餐飲"
+  ],
+  [
+   3,
+   "sample_20.jpg",
+   "污損",
+   "QR Code＋AI",
+   "date",
+   "2026-12-05",
+   null
+  ],
+  [
+   3,
+   "sample_20.jpg",
+   "污損",
+   "QR Code＋AI",
+   "category",
+   "交通",
+   "餐飲"
+  ]
+ ]
+}

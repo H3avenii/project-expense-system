@@ -1,0 +1,87 @@
+[
+ {
+  "kind": "便利商店",
+  "runs": 3,
+  "ai_all_correct": 3,
+  "system_all_correct": 3,
+  "ai_wrong_fields": [],
+  "status": [
+   "待確認",
+   "待確認",
+   "待確認"
+  ],
+  "category": [
+   "其他",
+   "其他",
+   "其他"
+  ],
+  "source": [
+   "QR Code＋AI",
+   "QR Code＋AI",
+   "QR Code＋AI"
+  ],
+  "items": [
+   "",
+   "",
+   ""
+  ]
+ },
+ {
+  "kind": "麵線店",
+  "runs": 3,
+  "ai_all_correct": 0,
+  "system_all_correct": 3,
+  "ai_wrong_fields": [
+   "date",
+   "date",
+   "date"
+  ],
+  "status": [
+   "已核對",
+   "已核對",
+   "已核對"
+  ],
+  "category": [
+   "餐飲",
+   "餐飲",
+   "餐飲"
+  ],
+  "source": [
+   "QR Code＋AI",
+   "QR Code＋AI",
+   "QR Code＋AI"
+  ],
+  "items": [
+   "大碗",
+   "大碗",
+   "大碗"
+  ]
+ },
+ {
+  "kind": "豆漿店",
+  "runs": 3,
+  "ai_all_correct": 3,
+  "system_all_correct": 3,
+  "ai_wrong_fields": [],
+  "status": [
+   "已核對",
+   "已核對",
+   "已核對"
+  ],
+  "category": [
+   "餐飲",
+   "餐飲",
+   "餐飲"
+  ],
+  "source": [
+   "QR Code＋AI",
+   "QR Code＋AI",
+   "QR Code＋AI"
+  ],
+  "items": [
+   "平台訂單",
+   "平台訂單",
+   "平台訂單"
+  ]
+ }
+]

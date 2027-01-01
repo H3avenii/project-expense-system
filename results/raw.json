@@ -1,0 +1,1791 @@
+{
+ "model": "gpt-5.6-luna",
+ "time": "2026-12-14T11:42:32",
+ "rows": [
+  {
+   "run": 1,
+   "file": "sample_01.jpg",
+   "qr": {
+    "invoice_no": "ZZ80059494",
+    "date": "2026-11-03",
+    "total": 75,
+    "seller_id": "45428410",
+    "items": [
+     {
+      "name": "鮪魚蛋吐司",
+      "qty": "1",
+      "price": "45"
+     },
+     {
+      "name": "大冰奶",
+      "qty": "1",
+      "price": "30"
+     }
+    ]
+   },
+   "ai": {
+    "fields": {
+     "invoice_no": "ZZ80059494",
+     "date": "2026-11-03",
+     "total": 75,
+     "seller": "晨光早餐坊",
+     "items": [
+      "鯖魚蛋吐司",
+      "大冰奶"
+     ],
+     "category": "餐飲"
+    },
+    "seconds": 2.73,
+    "input_tokens": 1713,
+    "output_tokens": 134
+   },
+   "error": null
+  },
+  {
+   "run": 1,
+   "file": "sample_02.jpg",
+   "qr": {
+    "invoice_no": "ZZ12393681",
+    "date": "2026-11-05",
+    "total": 89,
+    "seller_id": "59050759",
+    "items": [
+     {
+      "name": "鮭魚飯糰",
+      "qty": "1",
+      "price": "39"
+     },
+     {
+      "name": "無糖綠茶",
+      "qty": "2",
+      "price": "25"
+     }
+    ]
+   },
+   "ai": {
+    "fields": {
+     "invoice_no": "ZZ12393681",
+     "date": "2026-11-05",
+     "total": 89,
+     "seller": "好鄰便利店",
+     "items": [
+      "鮭魚飯糰",
+      "無糖綠茶"
+     ],
+     "category": "餐飲"
+    },
+    "seconds": 2.53,
+    "input_tokens": 1713,
+    "output_tokens": 129
+   },
+   "error": null
+  },
+  {
+   "run": 1,
+   "file": "sample_03.jpg",
+   "qr": {
+    "invoice_no": "ZZ72701006",
+    "date": "2026-11-08",
+    "total": 188,
+    "seller_id": "99826796",
+    "items": [
+     {
+      "name": "三號電池四入",
+      "qty": "1",
+      "price": "99"
+     },
+     {
+      "name": "抽取式衛生紙",
+      "qty": "1",
+      "price": "89"
+     }
+    ]
+   },
+   "ai": {
+    "fields": {
+     "invoice_no": "ZZ72701006",
+     "date": "2026-11-08",
+     "total": 188,
+     "seller": "好鄰便利店",
+     "items": [
+      "三號電池四入",
+      "抽取式衛生紙"
+     ],
+     "category": "日用品"
+    },
+    "seconds": 2.76,
+    "input_tokens": 1713,
+    "output_tokens": 134
+   },
+   "error": null
+  },
+  {
+   "run": 1,
+   "file": "sample_04.jpg",
+   "qr": {
+    "invoice_no": "ZZ84354454",
+    "date": "2026-11-10",
+    "total": 800,
+    "seller_id": "87173375",
+    "items": [
+     {
+      "name": "資料庫系統概論",
+      "qty": "1",
+      "price": "680"
+     },
+     {
+      "name": "螢光筆組",
+      "qty": "1",
+      "price": "120"
+     }
+    ]
+   },
+   "ai": {
+    "fields": {
+     "invoice_no": "ZZ84354454",
+     "date": "2026-11-10",
+     "total": 800,
+     "seller": "知行書局",
+     "items": [
+      "資料庫系統概論",
+      "螢光筆組"
+     ],
+     "category": "學習"
+    },
+    "seconds": 2.79,
+    "input_tokens": 1713,
+    "output_tokens": 149
+   },
+   "error": null
+  },
+  {
+   "run": 1,
+   "file": "sample_05.jpg",
+   "qr": {
+    "invoice_no": "ZZ77680295",
+    "date": "2026-11-12",
+    "total": 315,
+    "seller_id": "07553041",
+    "items": [
+     {
+      "name": "熱拿鐵",
+      "qty": "2",
+      "price": "120"
+     },
+     {
+      "name": "原味司康",
+      "qty": "1",
+      "price": "75"
+     }
+    ]
+   },
+   "ai": {
+    "fields": {
+     "invoice_no": "ZZ77680295",
+     "date": "2026-11-12",
+     "total": 315,
+     "seller": "山嵐咖啡",
+     "items": [
+      "熱拿鐵",
+      "原味司康"
+     ],
+     "category": "餐飲"
+    },
+    "seconds": 3.14,
+    "input_tokens": 1713,
+    "output_tokens": 176
+   },
+   "error": null
+  },
+  {
+   "run": 1,
+   "file": "sample_06.jpg",
+   "qr": {
+    "invoice_no": "ZZ20860402",
+    "date": "2026-11-14",
+    "total": 422,
+    "seller_id": "24167868",
+    "items": [
+     {
+      "name": "洗髮精",
+      "qty": "1",
+      "price": "199"
+     },
+     {
+      "name": "牙膏",
+      "qty": "2",
+      "price": "79"
+     },
+     {
+      "name": "垃圾袋",
+      "qty": "1",
+      "price": "65"
+     }
+    ]
+   },
+   "ai": {
+    "fields": {
+     "invoice_no": "ZZ20860402",
+     "date": "2026-11-14",
+     "total": 422,
+     "seller": "青禾超市",
+     "items": [
+      "洗髮精",
+      "牙膏",
+      "垃圾袋"
+     ],
+     "category": "日用品"
+    },
+    "seconds": 2.71,
+    "input_tokens": 1744,
+    "output_tokens": 152
+   },
+   "error": null
+  },
+  {
+   "run": 1,
+   "file": "sample_07.jpg",
+   "qr": {
+    "invoice_no": "ZZ10941289",
+    "date": "2026-11-15",
+    "total": 760,
+    "seller_id": "57161863",
+    "items": [
+     {
+      "name": "電影票",
+      "qty": "2",
+      "price": "290"
+     },
+     {
+      "name": "爆米花套餐",
+      "qty": "1",
+      "price": "180"
+     }
+    ]
+   },
+   "ai": {
+    "fields": {
+     "invoice_no": "ZZ10941289",
+     "date": "2026-11-15",
+     "total": 760,
+     "seller": "銀幕影城",
+     "items": [
+      "電影票",
+      "爆米花套餐"
+     ],
+     "category": "娛樂"
+    },
+    "seconds": 2.22,
+    "input_tokens": 1713,
+    "output_tokens": 109
+   },
+   "error": null
+  },
+  {
+   "run": 1,
+   "file": "sample_08.jpg",
+   "qr": {
+    "invoice_no": "ZZ96782094",
+    "date": "2026-11-18",
+    "total": 330,
+    "seller_id": "50099057",
+    "items": [
+     {
+      "name": "綜合感冒藥",
+      "qty": "1",
+      "price": "180"
+     },
+     {
+      "name": "醫用口罩",
+      "qty": "1",
+      "price": "150"
+     }
+    ]
+   },
+   "ai": {
+    "fields": {
+     "invoice_no": "ZZ96782094",
+     "date": "2026-11-18",
+     "total": 330,
+     "seller": "安心藥局",
+     "items": [
+      "綜合感冒藥",
+      "醫用口罩"
+     ],
+     "category": "醫療"
+    },
+    "seconds": 2.62,
+    "input_tokens": 1713,
+    "output_tokens": 127
+   },
+   "error": null
+  },
+  {
+   "run": 1,
+   "file": "sample_09.jpg",
+   "qr": {
+    "invoice_no": "ZZ60793619",
+    "date": "2026-11-21",
+    "total": 1290,
+    "seller_id": "53563270",
+    "items": [
+     {
+      "name": "連帽外套",
+      "qty": "1",
+      "price": "1290"
+     }
+    ]
+   },
+   "ai": {
+    "fields": {
+     "invoice_no": "ZZ60793619",
+     "date": "2026-11-21",
+     "total": 1290,
+     "seller": "木棉服飾",
+     "items": [
+      "連帽外套"
+     ],
+     "category": "服飾"
+    },
+    "seconds": 2.41,
+    "input_tokens": 1651,
+    "output_tokens": 143
+   },
+   "error": null
+  },
+  {
+   "run": 1,
+   "file": "sample_10.jpg",
+   "qr": {
+    "invoice_no": "ZZ48243095",
+    "date": "2026-11-23",
+    "total": 856,
+    "seller_id": "91044957",
+    "items": [
+     {
+      "name": "九五無鉛汽油",
+      "qty": "1",
+      "price": "856"
+     }
+    ]
+   },
+   "ai": {
+    "fields": {
+     "invoice_no": "ZZ48243095",
+     "date": "2026-11-23",
+     "total": 856,
+     "seller": "大河加油站",
+     "items": [
+      "九五無鉛汽油"
+     ],
+     "category": "交通"
+    },
+    "seconds": 2.32,
+    "input_tokens": 1651,
+    "output_tokens": 149
+   },
+   "error": null
+  },
+  {
+   "run": 1,
+   "file": "sample_11.jpg",
+   "qr": null,
+   "ai": {
+    "fields": {
+     "invoice_no": "ZZ89603704",
+     "date": "2026-11-26",
+     "total": 225,
+     "seller": "老曾牛肉麵",
+     "items": [
+      "牛肉麵",
+      "飲料"
+     ],
+     "category": "餐飲"
+    },
+    "seconds": 3.21,
+    "input_tokens": 1713,
+    "output_tokens": 183
+   },
+   "error": null
+  },
+  {
+   "run": 1,
+   "file": "sample_12.jpg",
+   "qr": null,
+   "ai": {
+    "fields": {
+     "invoice_no": "ZZ17566091",
+     "date": null,
+     "total": 236,
+     "seller": "鳥禾超市",
+     "items": [],
+     "category": "其他"
+    },
+    "seconds": 5.35,
+    "input_tokens": 1744,
+    "output_tokens": 390
+   },
+   "error": null
+  },
+  {
+   "run": 1,
+   "file": "sample_13.jpg",
+   "qr": null,
+   "ai": {
+    "fields": {
+     "invoice_no": "ZZ12044680",
+     "date": "2026-12-02",
+     "total": 529,
+     "seller": "彩虹文具行",
+     "items": [
+      "文具（399元）",
+      "文具（65元×2）"
+     ],
+     "category": "學習"
+    },
+    "seconds": 3.7,
+    "input_tokens": 1713,
+    "output_tokens": 200
+   },
+   "error": null
+  },
+  {
+   "run": 1,
+   "file": "sample_14.jpg",
+   "qr": null,
+   "ai": {
+    "fields": {
+     "invoice_no": "ZZ38487309",
+     "date": "2026-12-06",
+     "total": 750,
+     "seller": "知行書局",
+     "items": [],
+     "category": "學習"
+    },
+    "seconds": 3.36,
+    "input_tokens": 1651,
+    "output_tokens": 241
+   },
+   "error": null
+  },
+  {
+   "run": 1,
+   "file": "sample_15.jpg",
+   "qr": null,
+   "ai": {
+    "fields": {
+     "invoice_no": null,
+     "date": "2026-11-06",
+     "total": 235,
+     "seller": "平安計程車行",
+     "items": [
+      "車資"
+     ],
+     "category": "交通"
+    },
+    "seconds": 2.65,
+    "input_tokens": 1245,
+    "output_tokens": 120
+   },
+   "error": null
+  },
+  {
+   "run": 1,
+   "file": "sample_16.jpg",
+   "qr": null,
+   "ai": {
+    "fields": {
+     "invoice_no": null,
+     "date": "2026-11-11",
+     "total": 140,
+     "seller": "阿嬤自助餐",
+     "items": [
+      "雞腿便當",
+      "貢丸湯"
+     ],
+     "category": "餐飲"
+    },
+    "seconds": 2.88,
+    "input_tokens": 1307,
+    "output_tokens": 114
+   },
+   "error": null
+  },
+  {
+   "run": 1,
+   "file": "sample_17.jpg",
+   "qr": null,
+   "ai": {
+    "fields": {
+     "invoice_no": null,
+     "date": "2026-11-17",
+     "total": 186,
+     "seller": "快印影印店",
+     "items": [
+      "黑白影印 x86",
+      "膠裝 x2"
+     ],
+     "category": "學習"
+    },
+    "seconds": 3.15,
+    "input_tokens": 1307,
+    "output_tokens": 113
+   },
+   "error": null
+  },
+  {
+   "run": 1,
+   "file": "sample_18.jpg",
+   "qr": null,
+   "ai": {
+    "fields": {
+     "invoice_no": null,
+     "date": "2026-11-24",
+     "total": 200,
+     "seller": "仁愛牙醫診所",
+     "items": [
+      "掛號費",
+      "部分負擔"
+     ],
+     "category": "醫療"
+    },
+    "seconds": 3.32,
+    "input_tokens": 1307,
+    "output_tokens": 114
+   },
+   "error": null
+  },
+  {
+   "run": 1,
+   "file": "sample_19.jpg",
+   "qr": null,
+   "ai": {
+    "fields": {
+     "invoice_no": null,
+     "date": "2025-12-01",
+     "total": 570,
+     "seller": "星光聚遊館",
+     "items": [
+      "遊樂項目"
+     ],
+     "category": "娛樂"
+    },
+    "seconds": 4.4,
+    "input_tokens": 1307,
+    "output_tokens": 283
+   },
+   "error": null
+  },
+  {
+   "run": 1,
+   "file": "sample_20.jpg",
+   "qr": null,
+   "ai": {
+    "fields": {
+     "invoice_no": null,
+     "date": null,
+     "total": 350,
+     "seller": "阿榮快餐行",
+     "items": [
+      "餐點",
+      "餐點"
+     ],
+     "category": "餐飲"
+    },
+    "seconds": 7.73,
+    "input_tokens": 1307,
+    "output_tokens": 562
+   },
+   "error": null
+  },
+  {
+   "run": 2,
+   "file": "sample_01.jpg",
+   "qr": {
+    "invoice_no": "ZZ80059494",
+    "date": "2026-11-03",
+    "total": 75,
+    "seller_id": "45428410",
+    "items": [
+     {
+      "name": "鮪魚蛋吐司",
+      "qty": "1",
+      "price": "45"
+     },
+     {
+      "name": "大冰奶",
+      "qty": "1",
+      "price": "30"
+     }
+    ]
+   },
+   "ai": {
+    "fields": {
+     "invoice_no": "ZZ80059494",
+     "date": "2026-11-03",
+     "total": 75,
+     "seller": "晨光早餐坊",
+     "items": [
+      "鮪魚蛋吐司",
+      "大冰奶"
+     ],
+     "category": "餐飲"
+    },
+    "seconds": 2.06,
+    "input_tokens": 1713,
+    "output_tokens": 120
+   },
+   "error": null
+  },
+  {
+   "run": 2,
+   "file": "sample_02.jpg",
+   "qr": {
+    "invoice_no": "ZZ12393681",
+    "date": "2026-11-05",
+    "total": 89,
+    "seller_id": "59050759",
+    "items": [
+     {
+      "name": "鮭魚飯糰",
+      "qty": "1",
+      "price": "39"
+     },
+     {
+      "name": "無糖綠茶",
+      "qty": "2",
+      "price": "25"
+     }
+    ]
+   },
+   "ai": {
+    "fields": {
+     "invoice_no": "ZZ12393681",
+     "date": "2026-11-05",
+     "total": 89,
+     "seller": "好鄰便利店",
+     "items": [
+      "鮭魚飯糰",
+      "無糖綠茶"
+     ],
+     "category": "餐飲"
+    },
+    "seconds": 2.87,
+    "input_tokens": 1713,
+    "output_tokens": 158
+   },
+   "error": null
+  },
+  {
+   "run": 2,
+   "file": "sample_03.jpg",
+   "qr": {
+    "invoice_no": "ZZ72701006",
+    "date": "2026-11-08",
+    "total": 188,
+    "seller_id": "99826796",
+    "items": [
+     {
+      "name": "三號電池四入",
+      "qty": "1",
+      "price": "99"
+     },
+     {
+      "name": "抽取式衛生紙",
+      "qty": "1",
+      "price": "89"
+     }
+    ]
+   },
+   "ai": {
+    "fields": {
+     "invoice_no": "ZZ72701006",
+     "date": "2026-11-08",
+     "total": 188,
+     "seller": "好鄰便利店",
+     "items": [
+      "三號電池四入",
+      "抽取式衛生紙"
+     ],
+     "category": "日用品"
+    },
+    "seconds": 3.45,
+    "input_tokens": 1713,
+    "output_tokens": 151
+   },
+   "error": null
+  },
+  {
+   "run": 2,
+   "file": "sample_04.jpg",
+   "qr": {
+    "invoice_no": "ZZ84354454",
+    "date": "2026-11-10",
+    "total": 800,
+    "seller_id": "87173375",
+    "items": [
+     {
+      "name": "資料庫系統概論",
+      "qty": "1",
+      "price": "680"
+     },
+     {
+      "name": "螢光筆組",
+      "qty": "1",
+      "price": "120"
+     }
+    ]
+   },
+   "ai": {
+    "fields": {
+     "invoice_no": "ZZ84354454",
+     "date": "2026-11-10",
+     "total": 800,
+     "seller": "知行書局",
+     "items": [
+      "資料庫系統概論",
+      "螢光筆組"
+     ],
+     "category": "學習"
+    },
+    "seconds": 4.72,
+    "input_tokens": 1713,
+    "output_tokens": 132
+   },
+   "error": null
+  },
+  {
+   "run": 2,
+   "file": "sample_05.jpg",
+   "qr": {
+    "invoice_no": "ZZ77680295",
+    "date": "2026-11-12",
+    "total": 315,
+    "seller_id": "07553041",
+    "items": [
+     {
+      "name": "熱拿鐵",
+      "qty": "2",
+      "price": "120"
+     },
+     {
+      "name": "原味司康",
+      "qty": "1",
+      "price": "75"
+     }
+    ]
+   },
+   "ai": {
+    "fields": {
+     "invoice_no": "ZZ77680295",
+     "date": "2026-11-12",
+     "total": 315,
+     "seller": "山嵐咖啡",
+     "items": [
+      "熱拿鐵",
+      "原味司康"
+     ],
+     "category": "餐飲"
+    },
+    "seconds": 3.25,
+    "input_tokens": 1713,
+    "output_tokens": 154
+   },
+   "error": null
+  },
+  {
+   "run": 2,
+   "file": "sample_06.jpg",
+   "qr": {
+    "invoice_no": "ZZ20860402",
+    "date": "2026-11-14",
+    "total": 422,
+    "seller_id": "24167868",
+    "items": [
+     {
+      "name": "洗髮精",
+      "qty": "1",
+      "price": "199"
+     },
+     {
+      "name": "牙膏",
+      "qty": "2",
+      "price": "79"
+     },
+     {
+      "name": "垃圾袋",
+      "qty": "1",
+      "price": "65"
+     }
+    ]
+   },
+   "ai": {
+    "fields": {
+     "invoice_no": "ZZ20860402",
+     "date": "2026-11-14",
+     "total": 422,
+     "seller": "青禾超市",
+     "items": [
+      "洗髮精",
+      "牙膏",
+      "垃圾袋"
+     ],
+     "category": "日用品"
+    },
+    "seconds": 2.59,
+    "input_tokens": 1744,
+    "output_tokens": 151
+   },
+   "error": null
+  },
+  {
+   "run": 2,
+   "file": "sample_07.jpg",
+   "qr": {
+    "invoice_no": "ZZ10941289",
+    "date": "2026-11-15",
+    "total": 760,
+    "seller_id": "57161863",
+    "items": [
+     {
+      "name": "電影票",
+      "qty": "2",
+      "price": "290"
+     },
+     {
+      "name": "爆米花套餐",
+      "qty": "1",
+      "price": "180"
+     }
+    ]
+   },
+   "ai": {
+    "fields": {
+     "invoice_no": "ZZ10941289",
+     "date": "2026-11-15",
+     "total": 760,
+     "seller": "銀幕影城",
+     "items": [
+      "電影票",
+      "爆米花套餐"
+     ],
+     "category": "娛樂"
+    },
+    "seconds": 3.02,
+    "input_tokens": 1713,
+    "output_tokens": 131
+   },
+   "error": null
+  },
+  {
+   "run": 2,
+   "file": "sample_08.jpg",
+   "qr": {
+    "invoice_no": "ZZ96782094",
+    "date": "2026-11-18",
+    "total": 330,
+    "seller_id": "50099057",
+    "items": [
+     {
+      "name": "綜合感冒藥",
+      "qty": "1",
+      "price": "180"
+     },
+     {
+      "name": "醫用口罩",
+      "qty": "1",
+      "price": "150"
+     }
+    ]
+   },
+   "ai": {
+    "fields": {
+     "invoice_no": "ZZ96782094",
+     "date": "2026-11-18",
+     "total": 330,
+     "seller": "安心藥局",
+     "items": [
+      "綜合感冒藥",
+      "醫用口罩"
+     ],
+     "category": "醫療"
+    },
+    "seconds": 2.82,
+    "input_tokens": 1713,
+    "output_tokens": 129
+   },
+   "error": null
+  },
+  {
+   "run": 2,
+   "file": "sample_09.jpg",
+   "qr": {
+    "invoice_no": "ZZ60793619",
+    "date": "2026-11-21",
+    "total": 1290,
+    "seller_id": "53563270",
+    "items": [
+     {
+      "name": "連帽外套",
+      "qty": "1",
+      "price": "1290"
+     }
+    ]
+   },
+   "ai": {
+    "fields": {
+     "invoice_no": "ZZ60793619",
+     "date": "2026-11-21",
+     "total": 1290,
+     "seller": "木棉服飾",
+     "items": [
+      "連帽外套"
+     ],
+     "category": "服飾"
+    },
+    "seconds": 2.98,
+    "input_tokens": 1651,
+    "output_tokens": 126
+   },
+   "error": null
+  },
+  {
+   "run": 2,
+   "file": "sample_10.jpg",
+   "qr": {
+    "invoice_no": "ZZ48243095",
+    "date": "2026-11-23",
+    "total": 856,
+    "seller_id": "91044957",
+    "items": [
+     {
+      "name": "九五無鉛汽油",
+      "qty": "1",
+      "price": "856"
+     }
+    ]
+   },
+   "ai": {
+    "fields": {
+     "invoice_no": "ZZ48243095",
+     "date": "2026-11-23",
+     "total": 856,
+     "seller": "大河加油站",
+     "items": [
+      "九五無鉛汽油"
+     ],
+     "category": "交通"
+    },
+    "seconds": 3.15,
+    "input_tokens": 1651,
+    "output_tokens": 151
+   },
+   "error": null
+  },
+  {
+   "run": 2,
+   "file": "sample_11.jpg",
+   "qr": null,
+   "ai": {
+    "fields": {
+     "invoice_no": "ZZ89603704",
+     "date": "2026-11-20",
+     "total": 525,
+     "seller": "老董牛肉麵",
+     "items": [
+      "牛肉麵",
+      "小菜"
+     ],
+     "category": "餐飲"
+    },
+    "seconds": 3.86,
+    "input_tokens": 1713,
+    "output_tokens": 174
+   },
+   "error": null
+  },
+  {
+   "run": 2,
+   "file": "sample_12.jpg",
+   "qr": null,
+   "ai": {
+    "fields": {
+     "invoice_no": "ZZ17566091",
+     "date": null,
+     "total": 536,
+     "seller": "鳥禾超市",
+     "items": [],
+     "category": "餐飲"
+    },
+    "seconds": 4.42,
+    "input_tokens": 1744,
+    "output_tokens": 274
+   },
+   "error": null
+  },
+  {
+   "run": 2,
+   "file": "sample_13.jpg",
+   "qr": null,
+   "ai": {
+    "fields": {
+     "invoice_no": "ZZ12044680",
+     "date": "2026-12-02",
+     "total": 529,
+     "seller": "彩虹文具行",
+     "items": [
+      "文具 399元 × 1",
+      "文具 65元 × 2"
+     ],
+     "category": "學習"
+    },
+    "seconds": 3.71,
+    "input_tokens": 1713,
+    "output_tokens": 165
+   },
+   "error": null
+  },
+  {
+   "run": 2,
+   "file": "sample_14.jpg",
+   "qr": null,
+   "ai": {
+    "fields": {
+     "invoice_no": "ZZ38487309",
+     "date": "2026-12-06",
+     "total": 750,
+     "seller": "知行書局",
+     "items": [
+      "書籍"
+     ],
+     "category": "學習"
+    },
+    "seconds": 7.04,
+    "input_tokens": 1651,
+    "output_tokens": 410
+   },
+   "error": null
+  },
+  {
+   "run": 2,
+   "file": "sample_15.jpg",
+   "qr": null,
+   "ai": {
+    "fields": {
+     "invoice_no": null,
+     "date": "2026-11-06",
+     "total": 235,
+     "seller": "平安計程車行",
+     "items": [
+      "車資"
+     ],
+     "category": "交通"
+    },
+    "seconds": 2.71,
+    "input_tokens": 1245,
+    "output_tokens": 105
+   },
+   "error": null
+  },
+  {
+   "run": 2,
+   "file": "sample_16.jpg",
+   "qr": null,
+   "ai": {
+    "fields": {
+     "invoice_no": null,
+     "date": "2026-11-11",
+     "total": 140,
+     "seller": "阿嬤自助餐",
+     "items": [
+      "雞腿便當",
+      "貢丸湯"
+     ],
+     "category": "餐飲"
+    },
+    "seconds": 2.78,
+    "input_tokens": 1307,
+    "output_tokens": 116
+   },
+   "error": null
+  },
+  {
+   "run": 2,
+   "file": "sample_17.jpg",
+   "qr": null,
+   "ai": {
+    "fields": {
+     "invoice_no": null,
+     "date": "2026-11-17",
+     "total": 186,
+     "seller": "快印影印店",
+     "items": [
+      "黑白影印",
+      "膠裝"
+     ],
+     "category": "學習"
+    },
+    "seconds": 3.29,
+    "input_tokens": 1307,
+    "output_tokens": 125
+   },
+   "error": null
+  },
+  {
+   "run": 2,
+   "file": "sample_18.jpg",
+   "qr": null,
+   "ai": {
+    "fields": {
+     "invoice_no": null,
+     "date": "2026-11-24",
+     "total": 200,
+     "seller": "仁愛牙醫診所",
+     "items": [
+      "掛號費",
+      "部分負擔"
+     ],
+     "category": "醫療"
+    },
+    "seconds": 2.88,
+    "input_tokens": 1307,
+    "output_tokens": 118
+   },
+   "error": null
+  },
+  {
+   "run": 2,
+   "file": "sample_19.jpg",
+   "qr": null,
+   "ai": {
+    "fields": {
+     "invoice_no": null,
+     "date": null,
+     "total": 570,
+     "seller": "星光保齡館",
+     "items": [],
+     "category": "娛樂"
+    },
+    "seconds": 5.01,
+    "input_tokens": 1307,
+    "output_tokens": 296
+   },
+   "error": null
+  },
+  {
+   "run": 2,
+   "file": "sample_20.jpg",
+   "qr": null,
+   "ai": {
+    "fields": {
+     "invoice_no": null,
+     "date": "2025-12-05",
+     "total": 350,
+     "seller": "阿林快餐行",
+     "items": [
+      "餐點",
+      "餐點"
+     ],
+     "category": "餐飲"
+    },
+    "seconds": 4.61,
+    "input_tokens": 1307,
+    "output_tokens": 324
+   },
+   "error": null
+  },
+  {
+   "run": 3,
+   "file": "sample_01.jpg",
+   "qr": {
+    "invoice_no": "ZZ80059494",
+    "date": "2026-11-03",
+    "total": 75,
+    "seller_id": "45428410",
+    "items": [
+     {
+      "name": "鮪魚蛋吐司",
+      "qty": "1",
+      "price": "45"
+     },
+     {
+      "name": "大冰奶",
+      "qty": "1",
+      "price": "30"
+     }
+    ]
+   },
+   "ai": {
+    "fields": {
+     "invoice_no": "ZZ80059494",
+     "date": "2026-11-03",
+     "total": 75,
+     "seller": "晨光早餐坊",
+     "items": [
+      "鮪魚蛋吐司",
+      "大冰奶"
+     ],
+     "category": "餐飲"
+    },
+    "seconds": 2.9,
+    "input_tokens": 1713,
+    "output_tokens": 135
+   },
+   "error": null
+  },
+  {
+   "run": 3,
+   "file": "sample_02.jpg",
+   "qr": {
+    "invoice_no": "ZZ12393681",
+    "date": "2026-11-05",
+    "total": 89,
+    "seller_id": "59050759",
+    "items": [
+     {
+      "name": "鮭魚飯糰",
+      "qty": "1",
+      "price": "39"
+     },
+     {
+      "name": "無糖綠茶",
+      "qty": "2",
+      "price": "25"
+     }
+    ]
+   },
+   "ai": {
+    "fields": {
+     "invoice_no": "ZZ12393681",
+     "date": "2026-11-05",
+     "total": 89,
+     "seller": "好鄰便利店",
+     "items": [
+      "鮭魚飯糰",
+      "無糖綠茶"
+     ],
+     "category": "餐飲"
+    },
+    "seconds": 2.52,
+    "input_tokens": 1713,
+    "output_tokens": 119
+   },
+   "error": null
+  },
+  {
+   "run": 3,
+   "file": "sample_03.jpg",
+   "qr": {
+    "invoice_no": "ZZ72701006",
+    "date": "2026-11-08",
+    "total": 188,
+    "seller_id": "99826796",
+    "items": [
+     {
+      "name": "三號電池四入",
+      "qty": "1",
+      "price": "99"
+     },
+     {
+      "name": "抽取式衛生紙",
+      "qty": "1",
+      "price": "89"
+     }
+    ]
+   },
+   "ai": {
+    "fields": {
+     "invoice_no": "ZZ72701006",
+     "date": "2026-11-08",
+     "total": 188,
+     "seller": "好鄰便利店",
+     "items": [
+      "三號電池四入",
+      "抽取式衛生紙"
+     ],
+     "category": "日用品"
+    },
+    "seconds": 3.43,
+    "input_tokens": 1713,
+    "output_tokens": 148
+   },
+   "error": null
+  },
+  {
+   "run": 3,
+   "file": "sample_04.jpg",
+   "qr": {
+    "invoice_no": "ZZ84354454",
+    "date": "2026-11-10",
+    "total": 800,
+    "seller_id": "87173375",
+    "items": [
+     {
+      "name": "資料庫系統概論",
+      "qty": "1",
+      "price": "680"
+     },
+     {
+      "name": "螢光筆組",
+      "qty": "1",
+      "price": "120"
+     }
+    ]
+   },
+   "ai": {
+    "fields": {
+     "invoice_no": "ZZ84354454",
+     "date": "2026-11-10",
+     "total": 800,
+     "seller": "知行書局",
+     "items": [
+      "資料庫系統概論",
+      "螢光筆組"
+     ],
+     "category": "學習"
+    },
+    "seconds": 3.35,
+    "input_tokens": 1713,
+    "output_tokens": 133
+   },
+   "error": null
+  },
+  {
+   "run": 3,
+   "file": "sample_05.jpg",
+   "qr": {
+    "invoice_no": "ZZ77680295",
+    "date": "2026-11-12",
+    "total": 315,
+    "seller_id": "07553041",
+    "items": [
+     {
+      "name": "熱拿鐵",
+      "qty": "2",
+      "price": "120"
+     },
+     {
+      "name": "原味司康",
+      "qty": "1",
+      "price": "75"
+     }
+    ]
+   },
+   "ai": {
+    "fields": {
+     "invoice_no": "ZZ77680295",
+     "date": "2026-11-12",
+     "total": 315,
+     "seller": "山嵐咖啡",
+     "items": [
+      "熱拿鐵",
+      "原味司康"
+     ],
+     "category": "餐飲"
+    },
+    "seconds": 2.4,
+    "input_tokens": 1713,
+    "output_tokens": 138
+   },
+   "error": null
+  },
+  {
+   "run": 3,
+   "file": "sample_06.jpg",
+   "qr": {
+    "invoice_no": "ZZ20860402",
+    "date": "2026-11-14",
+    "total": 422,
+    "seller_id": "24167868",
+    "items": [
+     {
+      "name": "洗髮精",
+      "qty": "1",
+      "price": "199"
+     },
+     {
+      "name": "牙膏",
+      "qty": "2",
+      "price": "79"
+     },
+     {
+      "name": "垃圾袋",
+      "qty": "1",
+      "price": "65"
+     }
+    ]
+   },
+   "ai": {
+    "fields": {
+     "invoice_no": "ZZ20860402",
+     "date": "2026-11-14",
+     "total": 422,
+     "seller": "青禾超市",
+     "items": [
+      "洗髮精",
+      "牙膏",
+      "垃圾袋"
+     ],
+     "category": "日用品"
+    },
+    "seconds": 2.7,
+    "input_tokens": 1744,
+    "output_tokens": 163
+   },
+   "error": null
+  },
+  {
+   "run": 3,
+   "file": "sample_07.jpg",
+   "qr": {
+    "invoice_no": "ZZ10941289",
+    "date": "2026-11-15",
+    "total": 760,
+    "seller_id": "57161863",
+    "items": [
+     {
+      "name": "電影票",
+      "qty": "2",
+      "price": "290"
+     },
+     {
+      "name": "爆米花套餐",
+      "qty": "1",
+      "price": "180"
+     }
+    ]
+   },
+   "ai": {
+    "fields": {
+     "invoice_no": "ZZ10941289",
+     "date": "2026-11-15",
+     "total": 760,
+     "seller": "銀幕影城",
+     "items": [
+      "電影票",
+      "爆米花套餐"
+     ],
+     "category": "娛樂"
+    },
+    "seconds": 2.17,
+    "input_tokens": 1713,
+    "output_tokens": 119
+   },
+   "error": null
+  },
+  {
+   "run": 3,
+   "file": "sample_08.jpg",
+   "qr": {
+    "invoice_no": "ZZ96782094",
+    "date": "2026-11-18",
+    "total": 330,
+    "seller_id": "50099057",
+    "items": [
+     {
+      "name": "綜合感冒藥",
+      "qty": "1",
+      "price": "180"
+     },
+     {
+      "name": "醫用口罩",
+      "qty": "1",
+      "price": "150"
+     }
+    ]
+   },
+   "ai": {
+    "fields": {
+     "invoice_no": "ZZ96782094",
+     "date": "2026-11-18",
+     "total": 330,
+     "seller": "安心藥局",
+     "items": [
+      "綜合感冒藥",
+      "醫用口罩"
+     ],
+     "category": "醫療"
+    },
+    "seconds": 2.26,
+    "input_tokens": 1713,
+    "output_tokens": 123
+   },
+   "error": null
+  },
+  {
+   "run": 3,
+   "file": "sample_09.jpg",
+   "qr": {
+    "invoice_no": "ZZ60793619",
+    "date": "2026-11-21",
+    "total": 1290,
+    "seller_id": "53563270",
+    "items": [
+     {
+      "name": "連帽外套",
+      "qty": "1",
+      "price": "1290"
+     }
+    ]
+   },
+   "ai": {
+    "fields": {
+     "invoice_no": "ZZ60793619",
+     "date": "2026-11-21",
+     "total": 1290,
+     "seller": "木棉服飾",
+     "items": [
+      "連帽外套"
+     ],
+     "category": "服飾"
+    },
+    "seconds": 2.5,
+    "input_tokens": 1651,
+    "output_tokens": 143
+   },
+   "error": null
+  },
+  {
+   "run": 3,
+   "file": "sample_10.jpg",
+   "qr": {
+    "invoice_no": "ZZ48243095",
+    "date": "2026-11-23",
+    "total": 856,
+    "seller_id": "91044957",
+    "items": [
+     {
+      "name": "九五無鉛汽油",
+      "qty": "1",
+      "price": "856"
+     }
+    ]
+   },
+   "ai": {
+    "fields": {
+     "invoice_no": "ZZ48243095",
+     "date": "2026-11-23",
+     "total": 856,
+     "seller": "大河加油站",
+     "items": [
+      "九五無鉛汽油"
+     ],
+     "category": "交通"
+    },
+    "seconds": 2.41,
+    "input_tokens": 1651,
+    "output_tokens": 146
+   },
+   "error": null
+  },
+  {
+   "run": 3,
+   "file": "sample_11.jpg",
+   "qr": null,
+   "ai": {
+    "fields": {
+     "invoice_no": "ZZ89603704",
+     "date": "2026-11-26",
+     "total": 225,
+     "seller": "老董牛肉麵",
+     "items": [
+      "老董牛肉麵",
+      "小菜"
+     ],
+     "category": "餐飲"
+    },
+    "seconds": 3.3,
+    "input_tokens": 1713,
+    "output_tokens": 155
+   },
+   "error": null
+  },
+  {
+   "run": 3,
+   "file": "sample_12.jpg",
+   "qr": null,
+   "ai": {
+    "fields": {
+     "invoice_no": "ZZ17566091",
+     "date": null,
+     "total": 234,
+     "seller": "嘉禾超市",
+     "items": [],
+     "category": "其他"
+    },
+    "seconds": 4.47,
+    "input_tokens": 1744,
+    "output_tokens": 299
+   },
+   "error": null
+  },
+  {
+   "run": 3,
+   "file": "sample_13.jpg",
+   "qr": null,
+   "ai": {
+    "fields": {
+     "invoice_no": "ZZ12044680",
+     "date": "2026-12-02",
+     "total": 529,
+     "seller": "彩虹文具行",
+     "items": [
+      "文具，399元 × 1",
+      "文具，65元 × 2"
+     ],
+     "category": "學習"
+    },
+    "seconds": 3.57,
+    "input_tokens": 1713,
+    "output_tokens": 184
+   },
+   "error": null
+  },
+  {
+   "run": 3,
+   "file": "sample_14.jpg",
+   "qr": null,
+   "ai": {
+    "fields": {
+     "invoice_no": "ZZ38487309",
+     "date": "2026-12-06",
+     "total": 750,
+     "seller": "知行書局",
+     "items": [],
+     "category": "學習"
+    },
+    "seconds": 4.7,
+    "input_tokens": 1651,
+    "output_tokens": 305
+   },
+   "error": null
+  },
+  {
+   "run": 3,
+   "file": "sample_15.jpg",
+   "qr": null,
+   "ai": {
+    "fields": {
+     "invoice_no": null,
+     "date": "2026-11-06",
+     "total": 235,
+     "seller": "平安計程車行",
+     "items": [
+      "車資"
+     ],
+     "category": "交通"
+    },
+    "seconds": 2.16,
+    "input_tokens": 1245,
+    "output_tokens": 107
+   },
+   "error": null
+  },
+  {
+   "run": 3,
+   "file": "sample_16.jpg",
+   "qr": null,
+   "ai": {
+    "fields": {
+     "invoice_no": null,
+     "date": "2026-11-11",
+     "total": 140,
+     "seller": "阿嬤自助餐",
+     "items": [
+      "雞腿便當",
+      "貢丸湯"
+     ],
+     "category": "餐飲"
+    },
+    "seconds": 2.55,
+    "input_tokens": 1307,
+    "output_tokens": 112
+   },
+   "error": null
+  },
+  {
+   "run": 3,
+   "file": "sample_17.jpg",
+   "qr": null,
+   "ai": {
+    "fields": {
+     "invoice_no": null,
+     "date": "2026-11-17",
+     "total": 186,
+     "seller": "快印影印店",
+     "items": [
+      "黑白影印",
+      "膠裝"
+     ],
+     "category": "學習"
+    },
+    "seconds": 2.76,
+    "input_tokens": 1307,
+    "output_tokens": 116
+   },
+   "error": null
+  },
+  {
+   "run": 3,
+   "file": "sample_18.jpg",
+   "qr": null,
+   "ai": {
+    "fields": {
+     "invoice_no": null,
+     "date": "2026-11-24",
+     "total": 200,
+     "seller": "仁愛牙醫診所",
+     "items": [
+      "掛號費",
+      "部分負擔"
+     ],
+     "category": "醫療"
+    },
+    "seconds": 2.98,
+    "input_tokens": 1307,
+    "output_tokens": 120
+   },
+   "error": null
+  },
+  {
+   "run": 3,
+   "file": "sample_19.jpg",
+   "qr": null,
+   "ai": {
+    "fields": {
+     "invoice_no": null,
+     "date": "2023-12-01",
+     "total": 570,
+     "seller": "星光樂遊館",
+     "items": [
+      "票券"
+     ],
+     "category": "娛樂"
+    },
+    "seconds": 5.26,
+    "input_tokens": 1307,
+    "output_tokens": 262
+   },
+   "error": null
+  },
+  {
+   "run": 3,
+   "file": "sample_20.jpg",
+   "qr": null,
+   "ai": {
+    "fields": {
+     "invoice_no": null,
+     "date": null,
+     "total": 350,
+     "seller": "阿祥快餐行",
+     "items": [],
+     "category": "餐飲"
+    },
+    "seconds": 3.69,
+    "input_tokens": 1307,
+    "output_tokens": 242
+   },
+   "error": null
+  }
+ ]
+}
