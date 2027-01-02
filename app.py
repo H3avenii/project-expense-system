@@ -1,6 +1,7 @@
 """專案經費管理系統。執行：streamlit run app.py"""
 import json
 from datetime import date, timedelta
+from functools import partial
 from pathlib import Path
 
 import altair as alt
@@ -38,6 +39,50 @@ def bars(df, x, y, title):
     return (marks + text).properties(title=title, height=44 * len(df) + 20).configure_view(stroke=None)
 
 
+def project_form(key, submit, save, name="", owner="", budget=5000, start=None, end=None):
+    """新增和編輯共用的表單；save 收到五個欄位，同名時回傳 False。"""
+    with st.form(key, clear_on_submit=key == "new_project"):
+        a, b, c = st.columns([2, 1, 1])
+        name = a.text_input("專案名稱", name)
+        owner = b.text_input("負責人", owner)
+        budget = c.number_input("預算（元）", min_value=1, value=budget, step=500)
+        a, b = st.columns(2)
+        start = a.date_input("開始日期", start or date.today())
+        end = b.date_input("結束日期", end or date.today() + timedelta(days=60))
+        if st.form_submit_button(submit, type="primary"):
+            if not name.strip() or not owner.strip():
+                st.error("請填寫專案名稱和負責人。")
+            elif end < start:
+                st.error("結束日期不能早於開始日期。")
+            elif save(name, owner, budget, start, end):
+                st.rerun()
+            else:
+                st.error("已經有同名的專案。")
+
+
+@st.dialog("編輯專案", width="large")
+def edit_project(p):
+    project_form(f"edit_project_{p.id}", "儲存", partial(store.update_project, p.id),
+                 p.name, p.owner, int(p.budget), p.start, p.end)
+
+
+@st.dialog("刪除專案")
+def delete_project(p):
+    st.write("確定要刪除這個專案嗎？")
+    st.text(p.name)
+    if p.count:
+        st.warning(f"專案內的 {p.count} 筆支出（共 {money(p.spent)}）也會一起刪除，無法復原。", icon="⚠️")
+    else:
+        st.caption("這個專案沒有支出紀錄。刪除後無法復原。")
+    yes, no = st.columns(2)
+    if yes.button("確定刪除", type="primary", width="stretch"):
+        store.delete_project(p.id)
+        st.session_state.pop("results", None)  # 上一批辨識結果可能屬於這個專案
+        st.rerun()
+    if no.button("取消", width="stretch"):
+        st.rerun()
+
+
 with overview:
     df = store.projects()
     if df.empty:
@@ -60,25 +105,14 @@ with overview:
             c.metric("剩餘", money(p.budget - p.spent))
             d.metric("待確認", f"{p.pending} / {p.count} 筆")
             st.progress(min(used, 1.0), f"已使用 {used:.1%}")
+            with st.container(horizontal=True):
+                if st.button("編輯", key=f"edit_btn_{p.id}", icon=":material/edit:"):
+                    edit_project(p)
+                if st.button("刪除", key=f"delete_btn_{p.id}", icon=":material/delete:"):
+                    delete_project(p)
 
     with st.expander("新增專案", expanded=df.empty):
-        with st.form("new_project", clear_on_submit=True):
-            a, b, c = st.columns([2, 1, 1])
-            name = a.text_input("專案名稱")
-            owner = b.text_input("負責人")
-            budget = c.number_input("預算（元）", min_value=1, value=5000, step=500)
-            a, b = st.columns(2)
-            start = a.date_input("開始日期", date.today())
-            end = b.date_input("結束日期", date.today() + timedelta(days=60))
-            if st.form_submit_button("建立專案", type="primary"):
-                if not name.strip() or not owner.strip():
-                    st.error("請填寫專案名稱和負責人。")
-                elif end < start:
-                    st.error("結束日期不能早於開始日期。")
-                elif store.add_project(name, owner, budget, start, end):
-                    st.rerun()
-                else:
-                    st.error("已經有同名的專案。")
+        project_form("new_project", "建立專案", store.add_project)
 
 with upload:
     df = store.projects()

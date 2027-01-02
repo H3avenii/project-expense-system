@@ -90,6 +90,27 @@ class Store(unittest.TestCase):
     def test_same_project_name_is_rejected(self):
         self.assertFalse(store.add_project("畢業專題", "別人", 1, "2026-11-01", "2026-12-31", self.db))
 
+    def test_edit_project(self):
+        store.add(pipeline.merge(QR, AI), 1, self.db)
+        self.assertTrue(store.update_project(1, " 專題 ", "新負責人", 2000, "2026-10-01", "2027-01-31", self.db))
+        first, second = store.projects(self.db).to_dict("records")
+        self.assertEqual([first[k] for k in ("name", "owner", "budget", "start", "end", "spent")],
+                         ["專題", "新負責人", 2000, "2026-10-01", "2027-01-31", 340])
+        self.assertEqual((second["name"], second["budget"]), ("迎新活動", 1000))
+
+    def test_edit_project_cannot_take_existing_name(self):
+        self.assertFalse(store.update_project(1, "迎新活動", "測試員", 9, "2026-11-01", "2026-12-31", self.db))
+        self.assertEqual(store.projects(self.db).iloc[0]["budget"], 1000)
+
+    def test_delete_project_removes_only_its_own_expenses(self):
+        r = pipeline.merge(QR, AI)
+        store.add(r, 1, self.db)
+        store.add(r | {"invoice_no": "AB55667788"}, 2, self.db)
+        store.delete_project(1, self.db)
+        self.assertEqual(list(store.projects(self.db)["name"]), ["迎新活動"])
+        self.assertEqual(list(store.load(db=self.db)["invoice_no"]), ["AB55667788"])
+        self.assertTrue(store.add(r, 2, self.db))  # 刪除後，同一張發票可以重新報帳
+
     def test_invoice_cannot_be_claimed_by_two_projects(self):
         r = pipeline.merge(QR, AI)
         self.assertTrue(store.add(r, 1, self.db))

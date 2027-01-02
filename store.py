@@ -56,6 +56,24 @@ def add_project(name, owner, budget, start, end, db=None) -> bool:
         return False
 
 
+def update_project(project_id, name, owner, budget, start, end, db=None) -> bool:
+    """修改專案；和其他專案同名時不儲存，回傳 False。"""
+    try:
+        with _db(db) as con:
+            con.execute("UPDATE project SET name = ?, owner = ?, budget = ?, start = ?, end = ? WHERE id = ?",
+                        (name.strip(), owner.strip(), int(budget), str(start), str(end), int(project_id)))
+        return True
+    except sqlite3.IntegrityError:
+        return False
+
+
+def delete_project(project_id, db=None) -> None:
+    """刪除專案和它的所有支出；兩者在同一個交易內，不會只刪一半。"""
+    with _db(db) as con:
+        con.execute("DELETE FROM expense WHERE project_id = ?", [int(project_id)])
+        con.execute("DELETE FROM project WHERE id = ?", [int(project_id)])
+
+
 def projects(db=None) -> pd.DataFrame:
     """每個專案的預算、已用金額、筆數與待確認筆數。"""
     with _db(db) as con:
