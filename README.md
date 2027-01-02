@@ -24,6 +24,69 @@
 
 沒有金鑰也能執行，但只能讀取有 QR Code 的電子發票，分類要自己選。
 
+## 安裝與執行（WSL，需要 Python 3.12）
+
+1. 還沒有 WSL 的話，用系統管理員身分開啟 PowerShell，執行下面的指令，裝好後重新開機，再依畫面設定 Linux 帳號密碼。已經有 WSL 就跳過這步。
+
+   ```powershell
+   wsl --install -d Ubuntu-24.04
+   ```
+
+   接下來的步驟都在 Ubuntu 終端機執行。
+
+2. 安裝 Python 3.12 和 Git：
+
+   ```bash
+   sudo apt update
+   sudo apt install -y python3.12 python3.12-venv git
+   ```
+
+   Ubuntu 22.04 內建的是 Python 3.10，會出現「Unable to locate package python3.12」。先加入套件來源，再重新執行上面的安裝指令：
+
+   ```bash
+   sudo apt install -y software-properties-common
+   sudo add-apt-repository -y ppa:deadsnakes/ppa
+   ```
+
+3. 下載專案。請放在 Linux 的家目錄（`~`），不要放在 `/mnt/c` 底下，否則讀寫會很慢：
+
+   ```bash
+   cd ~
+   git clone https://github.com/H3avenii/project-expense-system.git
+   cd project-expense-system
+   ```
+
+4. 建立虛擬環境並安裝套件。Windows 建立的 `.venv` 不能在 WSL 使用，要重新建立：
+
+   ```bash
+   python3.12 -m venv .venv
+   .venv/bin/python -m pip install -r requirements.txt
+   ```
+
+5. 用 `nano .env` 建立設定檔，填入自己的 OpenAI API 金鑰，再按 `Ctrl+O`、`Enter` 存檔，`Ctrl+X` 離開：
+
+   ```
+   OPENAI_API_KEY=你的金鑰
+   ```
+
+6. 啟動系統，在 Windows 的瀏覽器開啟 http://localhost:8501：
+
+   ```bash
+   .venv/bin/python -m streamlit run app.py
+   ```
+
+   要停止時，在終端機按 `Ctrl+C`。
+
+### WSL 常見問題
+
+| 狀況 | 處理方式 |
+|---|---|
+| `ensurepip is not available` | 缺少 `python3.12-venv`，重做步驟 2，刪掉 `.venv` 後再做步驟 4 |
+| `Port 8501 is not available` | 已經有一個系統在執行，先關掉它，或在啟動指令後面加上 `--server.port 8502` |
+| 瀏覽器沒有自動開啟 | 正常，自己在 Windows 的瀏覽器輸入網址即可 |
+| 瀏覽器連不上 localhost | 在 PowerShell 執行 `wsl --shutdown`，重新開啟 Ubuntu 再啟動系統 |
+| 想從 Windows 檔案總管開啟專案 | 在專案資料夾執行 `explorer.exe .` |
+
 ## 檔案說明
 
 | 檔案 | 用途 |
